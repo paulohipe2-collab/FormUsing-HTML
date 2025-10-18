@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login & Registration Form</title>
+  <link href="https://unpkg.com/boxicons@latest/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="wrapper">
+    <!-- Login Form -->
+    <form id="loginForm" class="active-form">
+      <h1>Login</h1>
+      <div class="input-box">
+        <i class="bx bx-user icon-left"></i>
+        <input type="text" id="loginUsername" placeholder="Username" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-lock icon-left"></i>
+        <input type="password" id="loginPassword" placeholder="Password" required />
+        <span class="toggle-password" onclick="togglePassword('loginPassword', 'loginShowIcon')">
+          <i class="bx bx-show" id="loginShowIcon"></i>
+        </span>
+      </div>
+      <div class="remember-forgot">
+        <label><input type="checkbox" id="rememberMe" /> Remember me</label>
+        <a href="#" id="showForgot">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn">Login</button>
+      <p id="loginMessage" class="form-message"></p>
+      <div class="register-link">
+        <p>Don't have an account? <a href="#" id="showRegister">Register</a></p>
+      </div>
+    </form>
+
+    <!-- Register Form -->
+    <form id="registerForm" class="hidden-form">
+      <h1>Register</h1>
+      <div class="input-box">
+        <i class="bx bx-user icon-left"></i>
+        <input type="text" id="firstName" placeholder="First Name" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-user icon-left"></i>
+        <input type="text" id="lastName" placeholder="Last Name" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-envelope icon-left"></i>
+        <input type="email" id="email" placeholder="Email" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-cake icon-left"></i>
+        <input type="date" id="birthDate" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-user icon-left"></i>
+        <input type="text" id="registerUsername" placeholder="Username" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-lock icon-left"></i>
+        <input type="password" id="registerPassword" placeholder="Password" required />
+        <span class="toggle-password" onclick="togglePassword('registerPassword', 'registerShowIcon')">
+          <i class="bx bx-show" id="registerShowIcon"></i>
+        </span>
+      </div>
+      <button type="submit" class="btn">Register</button>
+      <p id="registerMessage" class="form-message"></p>
+      <div class="register-link">
+        <p>Already have an account? <a href="#" id="showLogin">Login</a></p>
+      </div>
+    </form>
+
+    <!-- Forgot Password Form -->
+    <form id="forgotForm" class="hidden-form">
+      <h1>Reset Password</h1>
+      <div class="input-box">
+        <i class="bx bx-user icon-left"></i>
+        <input type="text" id="forgotUsername" placeholder="Enter your username" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-cake icon-left"></i>
+        <input type="date" id="forgotBirthDate" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-lock icon-left"></i>
+        <input type="password" id="newPassword" placeholder="New Password" required />
+      </div>
+      <div class="input-box">
+        <i class="bx bx-lock icon-left"></i>
+        <input type="password" id="confirmNewPassword" placeholder="Confirm New Password" required />
+      </div>
+      <button type="submit" class="btn">Reset Password</button>
+      <p id="forgotMessage" class="form-message"></p>
+      <div class="register-link">
+        <p>Back to <a href="#" id="backToLogin">Login</a></p>
+      </div>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
